@@ -35,6 +35,8 @@ exclude_docs = """
 Referencia_CLI/**
 Guía_de_Estilo_del_Manual.md
 """
+extra_css = ["stylesheets/shiki-latino.css"]
+extra_javascript = ["javascripts/shiki-highlighter.js"]
 
 '''
 
@@ -95,7 +97,8 @@ def render(nav: list, indent: int = 0) -> list[str]:
 
 def construir_nav() -> list:
     nav = [
-        ("Inicio", "00_Intro.md"),
+        ("Inicio", "index.md"),
+        ("Introducción", "00_Intro.md"),
         ("Filosofía", "_Mantra_De_Latino.NET_.md"),
     ]
     grupos = [

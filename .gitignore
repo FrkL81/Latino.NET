@@ -58,3 +58,11 @@ pruebas/
 .venv*
 site/
 tools/indice/*.txt
+
+# Gramatica duplicada en docs: la fuente es extension/syntaxes/
+docs/assets/latino.tmLanguage.json
+
+# Residuos del entorno Python (paquete editable de Pygments)
+__pycache__/
+*.py[cod]
+*.egg-info/

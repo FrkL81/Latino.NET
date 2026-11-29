@@ -1,0 +1,15 @@
+/* Colores de los bloques latino resaltados por Shiki.
+   La gramatica vive en docs/assets/latino.tmLanguage.json; aqui solo se
+   selecciona entre los dos temas ya generados por codeToHtml. */
+
+.shiki,
+.shiki span {
+  color: var(--shiki-light);
+  background-color: var(--shiki-light-bg);
+}
+
+body[data-md-color-scheme="slate"] .shiki,
+body[data-md-color-scheme="slate"] .shiki span {
+  color: var(--shiki-dark) !important;
+  background-color: var(--shiki-dark-bg) !important;
+}
