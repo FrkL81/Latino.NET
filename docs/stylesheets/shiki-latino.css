@@ -13,3 +13,13 @@ body[data-md-color-scheme="slate"] .shiki span {
   color: var(--shiki-dark) !important;
   background-color: var(--shiki-dark-bg) !important;
 }
+
+/* Eliminar el fondo propio de Shiki para que coincida con el tema de Zensical */
+body[data-md-color-scheme] pre.shiki,
+body[data-md-color-scheme] code.shiki,
+body[data-md-color-scheme] .language-latino pre,
+body[data-md-color-scheme] .language-latino code,
+body[data-md-color-scheme] .language-latino .highlight,
+body[data-md-color-scheme] .shiki span {
+  background-color: transparent !important;
+}

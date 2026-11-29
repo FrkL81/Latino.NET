@@ -16,7 +16,21 @@ extra_javascript = ["javascripts/shiki-highlighter.js"]
 nav = [
 { "Inicio" = "index.md" },
 { "Introducción" = "00_Intro.md" },
-{ "Sintaxis y librerías" = [
+{ "Sintaxis Básica y Fundamentos" = [
+  { "Fundamentos" = "01_Fundamentos.md" },
+  { "Control" = "02_Control.md" },
+  { "Estructuras" = "03_Estructuras.md" },
+] },
+{ "Paradigmas de Programación" = [
+  { "Funciones" = "04_Funciones.md" },
+  { "Poo" = "05_POO.md" },
+  { "Programacion Funcional" = "06_Programacion_Funcional.md" },
+] },
+{ "Herramientas y Modularidad" = [
+  { "Herramientas" = "07_Herramientas.md" },
+  { "Modulos Extensibilidad" = "08_Modulos_Extensibilidad.md" },
+] },
+{ "Sintaxis Avanzada y Librerías" = [
   { "Sintaxis Errores Ecosistema" = "09_Más_Sintaxis_Errores_Lib/09.00_Sintaxis_Errores_Ecosistema.md" },
   { "Globales" = "09_Más_Sintaxis_Errores_Lib/09.01_globales.md" },
   { "Cadena" = "09_Más_Sintaxis_Errores_Lib/09.02_cadena.md" },
@@ -72,27 +86,12 @@ nav = [
     { "Termodinamica" = "09_Más_Sintaxis_Errores_Lib/09.18_plugin_formulas/09.18.26_Termodinamica.md" },
   ] },
 ] },
-{ "Filosofía" = "_Mantra_De_Latino.NET_.md" },
-{ "Fundamentos" = [
-  { "Fundamentos" = "01_Fundamentos.md" },
-  { "Control" = "02_Control.md" },
-  { "Estructuras" = "03_Estructuras.md" },
-] },
-{ "Paradigmas" = [
-  { "Funciones" = "04_Funciones.md" },
-  { "Poo" = "05_POO.md" },
-  { "Programacion Funcional" = "06_Programacion_Funcional.md" },
-] },
-{ "Herramientas" = [
-  { "Herramientas" = "07_Herramientas.md" },
-  { "Modulos Extensibilidad" = "08_Modulos_Extensibilidad.md" },
-] },
-{ "Avanzado y concurrencia" = [
+{ "Técnicas Avanzadas y Concurrencia" = [
   { "Metaprogramación" = "10_Metaprogramación.md" },
   { "Programación Concurrente" = "11_Programación_Concurrente.md" },
   { "Dop Y Persistencia" = "12_DOP_y_Persistencia.md" },
 ] },
-{ "Ecosistema y arquitectura" = [
+{ "Ecosistema y Arquitectura" = [
   { "Guia Plugins" = "13_Guia_Plugins.md" },
   { "Guia Arquitectura Interna" = "14_Guia_Arquitectura_Interna.md" },
   { "Mantenimiento Vscode" = "15_Mantenimiento_VSCode.md" },
@@ -101,16 +100,15 @@ nav = [
   { "Un Intérprete Rápido" = "18_Un_Intérprete_Rápido.md" },
   { "Curiosidades Del Lenguaje" = "19_Curiosidades_del_Lenguaje.md" },
 ] },
-{ "Referencia" = [
+{ "Filosofía del Lenguaje" = "_Mantra_De_Latino.NET_.md" },
+{ "Referencia Técnica" = [
   { "Referencia API" = "95_Referencia_API.md" },
   { "Referencia Snippets" = "96_Referencia_Snippets.md" },
   { "Referencia Keywords" = "97_Referencia_Keywords.md" },
   { "Referencia Strings Predefinidos" = "98_Referencia_Strings_Predefinidos.md" },
   { "Librerias Estandar" = "99_LIBRERIAS_ESTANDAR.md" },
 ] },
-{ "Decisiones" = [
-  { "Adr" = "decisiones/ADR.md" },
-] },
+{ "Decisiones de Diseño" = "decisiones/ADR.md" },
 ]
 
 [project.theme]

@@ -96,22 +96,18 @@ def render(nav: list, indent: int = 0) -> list[str]:
 
 
 def construir_nav() -> list:
+    """Orden pedagogico canonico, derivado del filesystem."""
+    def grupo(nombre: str, patrones: list[str]):
+        return (nombre, [(titulo(p), p.relative_to(DOCS).as_posix())
+                         for p in raiz_ordenada(patrones)])
+
     nav = [
         ("Inicio", "index.md"),
         ("Introducción", "00_Intro.md"),
-        ("Filosofía", "_Mantra_De_Latino.NET_.md"),
+        grupo("Sintaxis Básica y Fundamentos", ["01_*.md", "02_*.md", "03_*.md"]),
+        grupo("Paradigmas de Programación", ["04_*.md", "05_*.md", "06_*.md"]),
+        grupo("Herramientas y Modularidad", ["07_*.md", "08_*.md"]),
     ]
-    grupos = [
-        ("Fundamentos", ["01_*.md", "02_*.md", "03_*.md"]),
-        ("Paradigmas", ["04_*.md", "05_*.md", "06_*.md"]),
-        ("Herramientas", ["07_*.md", "08_*.md"]),
-        ("Avanzado y concurrencia", ["10_*.md", "11_*.md", "12_*.md"]),
-        ("Ecosistema y arquitectura", [f"{n:02d}_*.md" for n in range(13, 20)]),
-        ("Referencia", [f"{n:02d}_*.md" for n in range(95, 100)]),
-    ]
-    for nombre, patrones in grupos:
-        nav.append((nombre, [(titulo(p), p.relative_to(DOCS).as_posix())
-                             for p in raiz_ordenada(patrones)]))
 
     cap09 = DOCS / "09_Más_Sintaxis_Errores_Lib"
     if cap09.is_dir():
@@ -125,11 +121,22 @@ def construir_nav() -> list:
         if formulas:
             hijos.append(("Fórmulas", [(titulo(p), p.relative_to(DOCS).as_posix())
                                        for p in formulas]))
-        nav.insert(2, ("Sintaxis y librerías", hijos))
+        nav.append(("Sintaxis Avanzada y Librerías", hijos))
+
+    nav.append(grupo("Técnicas Avanzadas y Concurrencia",
+                     ["10_*.md", "11_*.md", "12_*.md"]))
+    nav.append(grupo("Ecosistema y Arquitectura",
+                     [f"{n:02d}_*.md" for n in range(13, 20)]))
+
+    mantra = DOCS / "_Mantra_De_Latino.NET_.md"
+    if mantra.exists():
+        nav.append(("Filosofía del Lenguaje", mantra.relative_to(DOCS).as_posix()))
+
+    nav.append(grupo("Referencia Técnica", [f"{n:02d}_*.md" for n in range(95, 100)]))
 
     adr = DOCS / "decisiones" / "ADR.md"
     if adr.exists():
-        nav.append(("Decisiones", [(titulo(adr), adr.relative_to(DOCS).as_posix())]))
+        nav.append(("Decisiones de Diseño", adr.relative_to(DOCS).as_posix()))
     return nav
 
 
