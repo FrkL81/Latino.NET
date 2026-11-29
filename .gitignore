@@ -53,3 +53,8 @@ dist/
 
 # --- QA Quality Assurance (solo para el equipo de calidad) ---
 pruebas/
+
+# --- Zensical: entorno y salida del sitio (FASE 1/2) ---
+.venv*
+site/
+tools/indice/*.txt

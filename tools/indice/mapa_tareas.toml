@@ -1,0 +1,159 @@
+# mapa_tareas.toml — SEMILLA (solo "Control de flujo")
+# Ubicación sugerida: tools/indice/mapa_tareas.toml
+#
+# Cada tarea apunta a un encabezado por su TEXTO (no por su ancla). El generador
+# (tools/generar_indice.py) resuelve el ancla con el mismo slugify que usa Zensical.
+# Si un encabezado se renombra, el build FALLA en vez de dejar un enlace roto.
+# Las rutas son relativas a docs/. El texto del encabezado va tal cual está en el .md
+# (con sus `backticks` y emojis, sin los # iniciales).
+
+[[tarea]]
+tema   = "Control de flujo · Decisiones"
+titulo = "Ejecutar código solo si se cumple una condición"
+claves = ["si", "condicional", "if"]
+destino = { archivo = "02_Control.md", encabezado = "La Estructura `si` - Tu Primera Decisión" }
+ver_tambien = [ { archivo = "96_Referencia_Snippets.md", encabezado = "`cond:si` - Condicional Simple" } ]
+
+[[tarea]]
+tema   = "Control de flujo · Decisiones"
+titulo = "Ofrecer una alternativa cuando la condición falla"
+claves = ["sino", "else"]
+destino = { archivo = "02_Control.md", encabezado = "Agregando Alternativas: `sino`" }
+ver_tambien = [ { archivo = "96_Referencia_Snippets.md", encabezado = "`cond:sino` - Condicional Si-Sino" } ]
+
+[[tarea]]
+tema   = "Control de flujo · Decisiones"
+titulo = "Encadenar varias condiciones"
+claves = ["osi", "else if"]
+destino = { archivo = "02_Control.md", encabezado = "Múltiples Condiciones: `osi`" }
+ver_tambien = [ { archivo = "96_Referencia_Snippets.md", encabezado = "`cond:osi` - Condicional Si-Osi-Sino" } ]
+
+[[tarea]]
+tema   = "Control de flujo · Decisiones"
+titulo = "Anidar condiciones"
+claves = ["anidadas"]
+destino = { archivo = "02_Control.md", encabezado = "Condiciones Anidadas" }
+
+[[tarea]]
+tema   = "Control de flujo · Decisiones"
+titulo = "Comparar valores y combinar condiciones (==, <, y, o, no)"
+claves = ["comparación", "operadores lógicos"]
+destino = { archivo = "02_Control.md", encabezado = "Operadores de Comparación" }
+ver_tambien = [ { archivo = "02_Control.md", encabezado = "Operadores Lógicos" } ]
+
+[[tarea]]
+tema   = "Control de flujo · Decisiones"
+titulo = "Elegir un valor en una sola línea (operador ternario)"
+claves = ["ternario", "?:"]
+destino = { archivo = "02_Control.md", encabezado = "El Operador Ternario `?:`" }
+ver_tambien = [ { archivo = "96_Referencia_Snippets.md", encabezado = "`cond:ternario` - Operador Ternario" } ]
+
+[[tarea]]
+tema   = "Control de flujo · Selección múltiple"
+titulo = "Seleccionar entre muchos casos (switch)"
+claves = ["elegir", "caso", "otro", "switch"]
+destino = { archivo = "02_Control.md", encabezado = "Sintaxis de `elegir`" }
+ver_tambien = [
+  { archivo = "02_Control.md", encabezado = "Cuándo Usar `elegir` vs `si/osi`" },
+  { archivo = "96_Referencia_Snippets.md", encabezado = "`cond:elegir` - Estructura Elegir (Switch)" },
+]
+
+[[tarea]]
+tema   = "Control de flujo · Selección múltiple"
+titulo = "Varios valores para un mismo caso de `elegir`"
+claves = ["elegir", "múltiples valores"]
+destino = { archivo = "02_Control.md", encabezado = "El Desafío: Múltiples Valores en un Caso" }
+
+[[tarea]]
+tema   = "Control de flujo · Bucles"
+titulo = "Repetir mientras una condición sea cierta"
+claves = ["mientras", "while"]
+destino = { archivo = "02_Control.md", encabezado = "El Bucle `mientras`" }
+ver_tambien = [ { archivo = "96_Referencia_Snippets.md", encabezado = "`loop:mientras` - Bucle Mientras" } ]
+
+[[tarea]]
+tema   = "Control de flujo · Bucles"
+titulo = "Repetir al menos una vez y terminar con una condición"
+claves = ["repetir", "hasta", "do-while"]
+destino = { archivo = "02_Control.md", encabezado = "El Bucle `repetir...hasta`" }
+ver_tambien = [ { archivo = "96_Referencia_Snippets.md", encabezado = "`loop:repetir` - Bucle Repetir-Hasta" } ]
+
+[[tarea]]
+tema   = "Control de flujo · Bucles"
+titulo = "Recorrer los elementos de una lista"
+claves = ["para", "foreach", "lista"]
+destino = { archivo = "02_Control.md", encabezado = "El Bucle `para` (Foreach)" }
+ver_tambien = [
+  { archivo = "02_Control.md", encabezado = "Iteración de Listas" },
+  { archivo = "96_Referencia_Snippets.md", encabezado = "`loop:para` - Bucle Para (Foreach)" },
+]
+
+[[tarea]]
+tema   = "Control de flujo · Bucles"
+titulo = "Generar una secuencia de números"
+claves = ["rango", "range"]
+destino = { archivo = "02_Control.md", encabezado = "La Función `rango()` - Generador Universal" }
+ver_tambien = [ { archivo = "96_Referencia_Snippets.md", encabezado = "`loop:rango` - Bucle Para-Rango (0 a N)" } ]
+
+[[tarea]]
+tema   = "Control de flujo · Bucles"
+titulo = "Recorrer los caracteres de una cadena"
+claves = ["rango", "cadena", "caracteres", "unicode"]
+destino = { archivo = "02_Control.md", encabezado = "Modo 2: Iteración de Cadenas" }
+ver_tambien = [ { archivo = "96_Referencia_Snippets.md", encabezado = "`loop:caracteres` - Bucle Para-Caracteres" } ]
+
+[[tarea]]
+tema   = "Control de flujo · Bucles"
+titulo = "Recorrer un diccionario (llaves o valores)"
+claves = ["diccionario", "llaves", "valores"]
+destino = { archivo = "02_Control.md", encabezado = "Iteración de Diccionarios" }
+
+[[tarea]]
+tema   = "Control de flujo · Bucles"
+titulo = "Bucle con contador explícito (for clásico)"
+claves = ["desde", "for"]
+destino = { archivo = "02_Control.md", encabezado = "El Bucle `desde` (For Clásico)" }
+ver_tambien = [
+  { archivo = "02_Control.md", encabezado = "Variaciones del Bucle `desde`" },
+  { archivo = "96_Referencia_Snippets.md", encabezado = "`loop:desde` - Bucle Desde (For C-Style)" },
+]
+
+[[tarea]]
+tema   = "Control de flujo · Bucles"
+titulo = "Contar hacia atrás"
+claves = ["desde", "descendente"]
+destino = { archivo = "02_Control.md", encabezado = "1. Contar Hacia Atrás" }
+
+[[tarea]]
+tema   = "Control de flujo · Bucles"
+titulo = "Evitar o escribir un bucle infinito"
+claves = ["infinito"]
+destino = { archivo = "02_Control.md", encabezado = "El Peligro del Bucle Infinito" }
+ver_tambien = [ { archivo = "96_Referencia_Snippets.md", encabezado = "`loop:infinito` - Bucle Infinito" } ]
+
+[[tarea]]
+tema   = "Control de flujo · Bucles"
+titulo = "Decidir qué bucle usar"
+claves = ["comparativa", "mientras", "para", "desde", "repetir"]
+destino = { archivo = "02_Control.md", encabezado = "📊 Comparativa Completa de Todos los Bucles" }
+ver_tambien = [ { archivo = "02_Control.md", encabezado = "Comparativa: `desde` vs `para + rango()`" } ]
+
+[[tarea]]
+tema   = "Control de flujo · Salidas y saltos"
+titulo = "Salir de un bucle de inmediato"
+claves = ["romper", "break"]
+destino = { archivo = "02_Control.md", encabezado = "`romper` - Salida Inmediata" }
+ver_tambien = [ { archivo = "02_Control.md", encabezado = "Bucles Anidados: `romper` Solo Sale del Más Interno" } ]
+
+[[tarea]]
+tema   = "Control de flujo · Salidas y saltos"
+titulo = "Saltar a la siguiente iteración"
+claves = ["continuar", "continue"]
+destino = { archivo = "02_Control.md", encabezado = "`continuar` - Saltar Iteración" }
+ver_tambien = [ { archivo = "02_Control.md", encabezado = "Combinando `romper` y `continuar`" } ]
+
+[[tarea]]
+tema   = "Control de flujo · Salidas y saltos"
+titulo = "Saltar a una etiqueta (GoTo)"
+claves = ["ir", "goto"]
+destino = { archivo = "02_Control.md", encabezado = "2.5 Saltos y GoTo: `ir` (Advertencia)" }
