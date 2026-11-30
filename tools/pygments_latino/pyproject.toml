@@ -11,4 +11,4 @@ description = "Conserva el alias latino en Pygments sin duplicar reglas de sinta
 latino = "pygments_latino:LatinoLexer"
 
 [tool.setuptools]
-py-modules = ["pygments_latino"]
+packages = ["pygments_latino"]
