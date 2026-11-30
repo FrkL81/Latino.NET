@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pygments-latino-alias"
+version = "0.1.0"
+description = "Conserva el alias latino en Pygments sin duplicar reglas de sintaxis"
+
+[project.entry-points."pygments.lexers"]
+latino = "pygments_latino:LatinoLexer"
+
+[tool.setuptools]
+packages = ["pygments_latino"]

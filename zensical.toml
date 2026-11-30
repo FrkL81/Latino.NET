@@ -1,0 +1,132 @@
+[project]
+site_name = "Latino.NET — Documentación Oficial"
+site_description = "Documentación oficial del lenguaje de programación Latino.NET basado en .NET 10."
+site_author = "Franklin A. Lara P. & Latino.NET Contributors"
+site_url = "https://frkl81.github.io/Latino.NET/"
+repo_url = "https://github.com/FrkL81/Latino.NET"
+repo_name = "FrkL81/Latino.NET"
+docs_dir = "docs"
+exclude_docs = """
+Referencia_CLI/**
+Guía_de_Estilo_del_Manual.md
+"""
+extra_css = ["stylesheets/shiki-latino.css", "stylesheets/portada.css"]
+extra_javascript = ["javascripts/shiki-highlighter.js"]
+
+nav = [
+{ "Inicio" = "index.md" },
+{ "Introducción" = "00_Intro.md" },
+{ "Extensión para VS Code" = "extension.md" },
+{ "Sintaxis Básica y Fundamentos" = [
+  { "Fundamentos" = "01_Fundamentos.md" },
+  { "Control" = "02_Control.md" },
+  { "Estructuras" = "03_Estructuras.md" },
+] },
+{ "Paradigmas de Programación" = [
+  { "Funciones" = "04_Funciones.md" },
+  { "Poo" = "05_POO.md" },
+  { "Programacion Funcional" = "06_Programacion_Funcional.md" },
+] },
+{ "Herramientas y Modularidad" = [
+  { "Herramientas" = "07_Herramientas.md" },
+  { "Modulos Extensibilidad" = "08_Modulos_Extensibilidad.md" },
+] },
+{ "Sintaxis Avanzada y Librerías" = [
+  { "Sintaxis Errores Ecosistema" = "09_Más_Sintaxis_Errores_Lib/09.00_Sintaxis_Errores_Ecosistema.md" },
+  { "Globales" = "09_Más_Sintaxis_Errores_Lib/09.01_globales.md" },
+  { "Cadena" = "09_Más_Sintaxis_Errores_Lib/09.02_cadena.md" },
+  { "Lista" = "09_Más_Sintaxis_Errores_Lib/09.03_lista.md" },
+  { "Dic" = "09_Más_Sintaxis_Errores_Lib/09.04_dic.md" },
+  { "Tupla" = "09_Más_Sintaxis_Errores_Lib/09.05_tupla.md" },
+  { "Conjunto" = "09_Más_Sintaxis_Errores_Lib/09.06_conjunto.md" },
+  { "Pila" = "09_Más_Sintaxis_Errores_Lib/09.07_pila.md" },
+  { "Cola" = "09_Más_Sintaxis_Errores_Lib/09.08_cola.md" },
+  { "Mate" = "09_Más_Sintaxis_Errores_Lib/09.09_mate.md" },
+  { "Sis" = "09_Más_Sintaxis_Errores_Lib/09.10_sis.md" },
+  { "Consola" = "09_Más_Sintaxis_Errores_Lib/09.11_consola.md" },
+  { "Validar" = "09_Más_Sintaxis_Errores_Lib/09.12_validar.md" },
+  { "Archivo" = "09_Más_Sintaxis_Errores_Lib/09.13_archivo.md" },
+  { "Web" = "09_Más_Sintaxis_Errores_Lib/09.14_web.md" },
+  { "Plugin Lapsos" = "09_Más_Sintaxis_Errores_Lib/09.15_plugin_lapsos.md" },
+  { "Plugin Hilos" = "09_Más_Sintaxis_Errores_Lib/09.16_plugin_hilos.md" },
+  { "Plugin Sqlite" = "09_Más_Sintaxis_Errores_Lib/09.17_plugin_sqlite.md" },
+  { "Plugin Texto" = "09_Más_Sintaxis_Errores_Lib/09.19_plugin_texto.md" },
+  { "Plugin ZIP" = "09_Más_Sintaxis_Errores_Lib/09.20_plugin_zip.md" },
+  { "Plugin Cripto" = "09_Más_Sintaxis_Errores_Lib/09.21_plugin_cripto.md" },
+  { "Plugin Env" = "09_Más_Sintaxis_Errores_Lib/09.22_plugin_env.md" },
+  { "Plugin Log" = "09_Más_Sintaxis_Errores_Lib/09.23_plugin_log.md" },
+  { "Plugin Proceso" = "09_Más_Sintaxis_Errores_Lib/09.24_plugin_proceso.md" },
+  { "Plugin Tabla" = "09_Más_Sintaxis_Errores_Lib/09.25_plugin_tabla.md" },
+  { "Fórmulas" = [
+    { "Introduccion" = "09_Más_Sintaxis_Errores_Lib/09.18_plugin_formulas/09.18.00_Introduccion.md" },
+    { "Aerodinamica" = "09_Más_Sintaxis_Errores_Lib/09.18_plugin_formulas/09.18.01_Aerodinamica.md" },
+    { "Algebralineal" = "09_Más_Sintaxis_Errores_Lib/09.18_plugin_formulas/09.18.02_AlgebraLineal.md" },
+    { "Astronomia" = "09_Más_Sintaxis_Errores_Lib/09.18_plugin_formulas/09.18.03_Astronomia.md" },
+    { "Calculo" = "09_Más_Sintaxis_Errores_Lib/09.18_plugin_formulas/09.18.04_Calculo.md" },
+    { "Cinematica" = "09_Más_Sintaxis_Errores_Lib/09.18_plugin_formulas/09.18.05_Cinematica.md" },
+    { "Computacion" = "09_Más_Sintaxis_Errores_Lib/09.18_plugin_formulas/09.18.06_Computacion.md" },
+    { "Dinamica" = "09_Más_Sintaxis_Errores_Lib/09.18_plugin_formulas/09.18.07_Dinamica.md" },
+    { "Economia" = "09_Más_Sintaxis_Errores_Lib/09.18_plugin_formulas/09.18.08_Economia.md" },
+    { "Edo" = "09_Más_Sintaxis_Errores_Lib/09.18_plugin_formulas/09.18.09_Edo.md" },
+    { "Electricidad" = "09_Más_Sintaxis_Errores_Lib/09.18_plugin_formulas/09.18.10_Electricidad.md" },
+    { "Estadistica" = "09_Más_Sintaxis_Errores_Lib/09.18_plugin_formulas/09.18.11_Estadistica.md" },
+    { "Estructuras" = "09_Más_Sintaxis_Errores_Lib/09.18_plugin_formulas/09.18.12_Estructuras.md" },
+    { "Finanzas" = "09_Más_Sintaxis_Errores_Lib/09.18_plugin_formulas/09.18.13_Finanzas.md" },
+    { "Fisicacuantica" = "09_Más_Sintaxis_Errores_Lib/09.18_plugin_formulas/09.18.14_FisicaCuantica.md" },
+    { "Fluidos" = "09_Más_Sintaxis_Errores_Lib/09.18_plugin_formulas/09.18.15_Fluidos.md" },
+    { "Geometria" = "09_Más_Sintaxis_Errores_Lib/09.18_plugin_formulas/09.18.16_Geometria.md" },
+    { "Hidraulica" = "09_Más_Sintaxis_Errores_Lib/09.18_plugin_formulas/09.18.17_Hidraulica.md" },
+    { "Interpolacion" = "09_Más_Sintaxis_Errores_Lib/09.18_plugin_formulas/09.18.18_Interpolacion.md" },
+    { "Matematicas" = "09_Más_Sintaxis_Errores_Lib/09.18_plugin_formulas/09.18.19_Matematicas.md" },
+    { "Ondas" = "09_Más_Sintaxis_Errores_Lib/09.18_plugin_formulas/09.18.20_Ondas.md" },
+    { "Optica" = "09_Más_Sintaxis_Errores_Lib/09.18_plugin_formulas/09.18.21_Optica.md" },
+    { "Optimizacion" = "09_Más_Sintaxis_Errores_Lib/09.18_plugin_formulas/09.18.22_Optimizacion.md" },
+    { "Quimica" = "09_Más_Sintaxis_Errores_Lib/09.18_plugin_formulas/09.18.23_Quimica.md" },
+    { "Raices" = "09_Más_Sintaxis_Errores_Lib/09.18_plugin_formulas/09.18.24_Raices.md" },
+    { "Senales" = "09_Más_Sintaxis_Errores_Lib/09.18_plugin_formulas/09.18.25_Senales.md" },
+    { "Termodinamica" = "09_Más_Sintaxis_Errores_Lib/09.18_plugin_formulas/09.18.26_Termodinamica.md" },
+  ] },
+] },
+{ "Técnicas Avanzadas y Concurrencia" = [
+  { "Metaprogramación" = "10_Metaprogramación.md" },
+  { "Programación Concurrente" = "11_Programación_Concurrente.md" },
+  { "Dop Y Persistencia" = "12_DOP_y_Persistencia.md" },
+] },
+{ "Ecosistema y Arquitectura" = [
+  { "Guia Plugins" = "13_Guia_Plugins.md" },
+  { "Guia Arquitectura Interna" = "14_Guia_Arquitectura_Interna.md" },
+  { "Mantenimiento Vscode" = "15_Mantenimiento_VSCode.md" },
+  { "Guia Comunidad Contribucion" = "16_Guia_Comunidad_Contribucion.md" },
+  { "Ingenieria Industrial" = "17_Ingenieria_Industrial.md" },
+  { "Un Intérprete Rápido" = "18_Un_Intérprete_Rápido.md" },
+  { "Curiosidades Del Lenguaje" = "19_Curiosidades_del_Lenguaje.md" },
+] },
+{ "Filosofía del Lenguaje" = "_Mantra_De_Latino.NET_.md" },
+{ "Referencia Técnica" = [
+  { "Referencia API" = "95_Referencia_API.md" },
+  { "Referencia Snippets" = "96_Referencia_Snippets.md" },
+  { "Referencia Keywords" = "97_Referencia_Keywords.md" },
+  { "Referencia Strings Predefinidos" = "98_Referencia_Strings_Predefinidos.md" },
+  { "Librerias Estandar" = "99_LIBRERIAS_ESTANDAR.md" },
+] },
+{ "Decisiones de Diseño" = "decisiones/ADR.md" },
+]
+
+[project.theme]
+language = "es"
+favicon = "assets/images/favicon.ico"
+features = [
+  "navigation.sections", "navigation.top", "navigation.tracking",
+  "toc.follow", "search.highlight", "search.suggest",
+  "content.code.copy"
+]
+
+[[project.theme.palette]]
+scheme = "slate"
+toggle.icon = "lucide/sun"
+toggle.name = "Cambiar a modo claro"
+
+[[project.theme.palette]]
+scheme = "default"
+toggle.icon = "lucide/moon"
+toggle.name = "Cambiar a modo oscuro"

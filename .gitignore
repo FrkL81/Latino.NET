@@ -53,3 +53,21 @@ dist/
 
 # --- QA Quality Assurance (solo para el equipo de calidad) ---
 pruebas/
+
+# --- Zensical: entorno y salida del sitio (FASE 1/2) ---
+.venv*
+site/
+tools/indice/*.txt
+
+# Gramatica duplicada en docs: la fuente es extension/syntaxes/
+docs/assets/latino.tmLanguage.json
+
+# Residuos del entorno Python (paquete editable de Pygments)
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Pagina y recursos generados desde extension/ (la fuente es extension/README.md)
+docs/extension.md
+docs/assets/extension/
+docs/assets/images/favicon.ico
