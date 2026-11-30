@@ -195,6 +195,27 @@ Si **NO** configuraste el PATH en el paso anterior (o si VS Code no encuentra el
 3. En la opción **Binary Path**, pega la ruta completa a tu archivo `latino.exe`.
    - *Ejemplo:* `C:\LatinoNET\latino.exe`
 
+## 📄 Extensión de Archivo y Asociación
+
+Latino.NET utiliza la extensión de archivo `.lat`, heredada del lenguaje Latino original:
+
+| Propiedad | Valor |
+| :--- | :--- |
+| **Extensión** | `.lat` |
+| **ID de lenguaje** | `latino` |
+| **Alias** | `Latino`, `latino` |
+| **Nombre** | Latino |
+
+### Contexto de la extensión
+
+La extensión `.lat` pertenece al ecosistema Latino desde hace más de una década. El proyecto original y sus derivados —incluido Latino.NET— la comparten, y el ecosistema cuenta con soporte de resaltado para VS Code y Sublime Text, entre otros.
+
+### Proyectos que la utilizan
+
+Latino.NET no busca apoderarse de la extensión. La registra como lo que es: la extensión del ecosistema Latino, compartida entre implementaciones.
+
+---
+
 ## **⚠️ ADVERTENCIA: Conflicto con Latino Clásico**
 
 Si ya tienes instalada la versión clásica de Latino (C), es probable que tu sistema intente ejecutar esa versión en lugar de Latino.NET, ya que ambos utilizan el mismo comando: `latino`.
@@ -360,6 +381,24 @@ Latino.NET no habría sido posible sin la visión pionera de quienes nos precedi
 - **Melvin Guerrero:** El actual guardián del clásico Latino (v1.1+). Su dedicación y mantenimiento constante han mantenido viva la llama y permitido que la comunidad siga creciendo hasta hoy.
 
 De ellos heredamos la sintaxis, la filosofía y, lo más importante, una comunidad interesada en el desarrollo de software con código en español. Latino.NET intenta honrar ese legado llevando la arquitectura del lenguaje a la era moderna con .NET, para que el sueño de un lenguaje hispano siga siendo relevante y potente en la industria del futuro.
+
+#### El ecosistema Latino hoy
+
+Latino es un lenguaje vivo, con múltiples implementaciones y proyectos alrededor de una misma sintaxis en español:
+
+```text
+Latino (lenguaje)
+├── Implementación original — github.com/lenguaje-latino/latino
+│   (iniciada por primitivorm en 2015, mantenida hoy por MelvinG24)
+├── Latino.NET — github.com/FrkL81/Latino.NET
+│   ├── Extensión para VS Code (incluye servidor LSP)
+│   └── Suite de QA — 85+ tests de estrés y validación empírica
+├── Manual del clásico — manual.lenguajelatino.org
+└── Proyectos comunitarios — videojuegos, bots, automatización
+```
+
+LATINO no es un lenguaje muerto. Es un ecosistema vivo con múltiples implementaciones.
+Registrar la extensión `.lat` en GitHub Linguist beneficiaría a todos estos proyectos, no solo al nuestro.
 
 #### Del Equipo Actual (Latino.NET)
 
