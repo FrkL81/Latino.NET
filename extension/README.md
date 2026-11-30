@@ -11,7 +11,7 @@ Proporciona resaltado de sintaxis, detección de errores, autocompletado intelig
 
 ## 📋 Prerrequisitos
 
-Esta extensión requiere el motor (compilador) de Latino.NET instalado en tu sistema para funcionar.
+Esta extensión requiere el motor (intérprete) de Latino.NET instalado en tu sistema para funcionar.
 
 👉 **[Descargar Latino.NET (Windows / Linux)](https://github.com/FrkL81/Latino.NET/releases/latest)**
 

@@ -68,7 +68,7 @@ Latino.NET mira hacia adelante sin olvidar de dónde viene.
 
 ## 📥 Descarga e Instalación
 
-### 1. El Compilador (Motor)
+### 1. El Intérprete (Motor)
 
 Descarga la última versión lista para usar (no requiere instalar .NET) desde la sección de **Releases** o usa los archivos en este repositorio.
 
