@@ -313,7 +313,9 @@ Mejorar la "inteligencia" del editor para detectar errores lógicos mientras se 
 
 ## 📚 Documentación
 
-El repositorio incluye el **Manual Oficial**, organizado modularmente. Todo lo expuesto en el manual oficial es 100% soportado:
+👉 **[Manual Oficial en la web](https://frkl81.github.io/Latino.NET/)** — navegación completa, búsqueda integrada y resaltado de sintaxis Latino.
+
+Los enlaces de abajo apuntan a los archivos Markdown del repositorio. Todo lo expuesto en el manual oficial es 100% soportado:
 
 - **Aprendizaje:**
   - [Introducción](docs/00_Intro.md)
