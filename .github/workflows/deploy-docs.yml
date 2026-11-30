@@ -40,7 +40,9 @@ jobs:
         run: python -m zensical build --clean --strict
       - name: Verificar sitio
         run: python tools/verificar_sitio.py
-      - uses: actions/configure-pages@v6
+      - name: Configurar Pages (solo al publicar)
+        if: github.event_name == 'release' || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')
+        uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site
