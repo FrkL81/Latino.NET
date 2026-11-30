@@ -117,10 +117,7 @@ Con el PATH configurado solo escribes:
    sudo ln -sf ~/latino/latino /usr/local/bin/latino
    ```
 
-   > **💡 Por qué un enlace simbólico:** el motor resuelve sus plugins en la carpeta
-   > `lib/` que acompaña al binario. Mover solo el ejecutable (`sudo mv .../latino
-   > /usr/local/bin/`) deja `lib/` atrás y los plugins dejan de cargar; el enlace
-   > los mantiene juntos.
+   > **💡 Por qué un enlace simbólico:** el motor resuelve sus plugins en la carpeta `lib/` que acompaña al binario. Mover solo el ejecutable (`sudo mv .../latino /usr/local/bin/`) deja `lib/` atrás y los plugins dejan de cargar; el enlace los mantiene juntos.
 
    > **💡 Alternativa sin sudo:** crea el enlace en tu propio `PATH`:
    >
