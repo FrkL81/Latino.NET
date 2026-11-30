@@ -16,6 +16,7 @@ extra_javascript = ["javascripts/shiki-highlighter.js"]
 nav = [
 { "Inicio" = "index.md" },
 { "Introducción" = "00_Intro.md" },
+{ "Extensión para VS Code" = "extension.md" },
 { "Sintaxis Básica y Fundamentos" = [
   { "Fundamentos" = "01_Fundamentos.md" },
   { "Control" = "02_Control.md" },
@@ -113,6 +114,7 @@ nav = [
 
 [project.theme]
 language = "es"
+favicon = "assets/images/favicon.ico"
 features = [
   "navigation.sections", "navigation.top", "navigation.tracking",
   "toc.follow", "search.highlight", "search.suggest",

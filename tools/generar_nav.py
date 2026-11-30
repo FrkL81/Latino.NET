@@ -43,6 +43,7 @@ extra_javascript = ["javascripts/shiki-highlighter.js"]
 TEMA = """
 [project.theme]
 language = "es"
+favicon = "assets/images/favicon.ico"
 features = [
   "navigation.sections", "navigation.top", "navigation.tracking",
   "toc.follow", "search.highlight", "search.suggest",
@@ -104,6 +105,7 @@ def construir_nav() -> list:
     nav = [
         ("Inicio", "index.md"),
         ("Introducción", "00_Intro.md"),
+        ("Extensión para VS Code", "extension.md"),
         grupo("Sintaxis Básica y Fundamentos", ["01_*.md", "02_*.md", "03_*.md"]),
         grupo("Paradigmas de Programación", ["04_*.md", "05_*.md", "06_*.md"]),
         grupo("Herramientas y Modularidad", ["07_*.md", "08_*.md"]),

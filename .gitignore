@@ -66,3 +66,8 @@ docs/assets/latino.tmLanguage.json
 __pycache__/
 *.py[cod]
 *.egg-info/
+
+# Pagina y recursos generados desde extension/ (la fuente es extension/README.md)
+docs/extension.md
+docs/assets/extension/
+docs/assets/images/favicon.ico

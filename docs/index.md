@@ -10,10 +10,11 @@
 [![.NET 10](https://img.shields.io/badge/.NET-10-purple.svg)](https://dotnet.microsoft.com/download/dotnet/10.0)
 
 [🚀 Comenzar el Manual](00_Intro.md){ .md-button .md-button--primary }
+[🧩 Extensión para VS Code](extension.md){ .md-button }
 [⚡ Probar en la Nube (Codespaces)](https://codespaces.new/FrkL81/Latino.NET){ .md-button }
 [📦 Descargar Binarios](https://github.com/FrkL81/Latino.NET/releases){ .md-button }
 
-<small>*(La ejecución en la nube requiere una cuenta personal de GitHub; el plan gratuito GitHub Free incluye una cuota mensual de Codespaces)*</small>
+<small>*(La ejecución en la nube requiere una cuenta personal de GitHub; el plan gratuito GitHub Free incluye una cuota mensual de Codespaces)* · [Reportar un error](https://github.com/FrkL81/Latino.NET/issues)</small>
 
 </div>
 
