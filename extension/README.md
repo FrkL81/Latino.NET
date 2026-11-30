@@ -17,6 +17,44 @@ Esta extensión requiere el motor (compilador) de Latino.NET instalado en tu sis
 
 ---
 
+## Instalar la extensión desde un `.vsix`
+
+La extensión Latino.NET todavía no está publicada en el Marketplace. El paquete de instalación es un archivo `.vsix`, disponible en [Releases](https://github.com/FrkL81/Latino.NET/releases/latest) con el nombre `latino-net-vscode-<versión>.vsix`.
+
+### Desde la interfaz de VS Code
+
+1. Descarga el `.vsix` de la última versión desde Releases.
+2. Abre la vista de Extensiones con `Ctrl+Shift+X`.
+3. Abre el menú «…» en la parte superior de esa vista y selecciona **Instalar desde VSIX…**.
+4. Elige el archivo descargado. Si la extensión ya estaba instalada, acepta el reemplazo y recarga la ventana cuando se te pida.
+
+<video autoplay loop muted playsinline aria-label="Instalación de la extensión Latino.NET desde un archivo VSIX en la vista de Extensiones de VS Code">
+  <source src="images/instala_desde_vsix.webm" type="video/webm">
+  Tu navegador no admite vídeo HTML5; sigue los pasos en texto de esta sección.
+</video>
+
+### Desde la paleta de comandos
+
+Pulsa `Ctrl+Shift+P` y escribe *Extensions: Install from VSIX…* (en VS Code en español, *Instalar desde VSIX…*). Después selecciona el archivo `.vsix` descargado.
+
+### Desde la línea de comandos
+
+```bash
+code --install-extension latino-net-vscode-<versión>.vsix
+```
+
+Sustituye `<versión>` por la del archivo descargado. En VSCodium el mismo comando se escribe con `codium`:
+
+```bash
+codium --install-extension latino-net-vscode-<versión>.vsix
+```
+
+En otros derivados de VS Code comprueba primero el nombre del ejecutable con `<programa> --help` y busca la opción `--install-extension`.
+
+La extensión necesita el motor de Latino.NET instalado. Si el ejecutable no está en el PATH, configura **Binary Path** como se explica en la sección Configuración de este documento.
+
+---
+
 ## 🚀 Características
 
 ### 🧠 IntelliSense (Autocompletado y Ayuda)

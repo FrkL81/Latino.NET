@@ -1,0 +1,23 @@
+/* Botones de la portada: filas uniformes con separacion visible */
+.botones-portada {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.9rem 1rem;
+  margin: 1.5rem 0 1.1rem;
+}
+
+.botones-portada p {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.9rem 1rem;
+  margin: 0;
+}
+
+.botones-portada .md-button {
+  margin: 0;
+  white-space: nowrap;
+}

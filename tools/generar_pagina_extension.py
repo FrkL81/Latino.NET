@@ -24,6 +24,8 @@ def main() -> None:
     texto = README.read_text(encoding="utf-8")
     n_imagenes = len(REMOTA.findall(texto))
     texto = REMOTA.sub(lambda m: "assets/extension/" + m.group(1), texto)
+    texto = texto.replace("](images/", "](assets/extension/")
+    texto = texto.replace('src="images/', 'src="assets/extension/')
     for viejo, nuevo in ENLACES.items():
         if viejo not in texto:
             raise SystemExit("Falta el enlace esperado en el README: " + viejo)
