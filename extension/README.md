@@ -25,7 +25,7 @@ La extensión Latino.NET todavía no está publicada en el Marketplace. El paque
 
 1. Descarga el `.vsix` de la última versión desde Releases.
 2. Abre la vista de Extensiones con `Ctrl+Shift+X`.
-3. Abre el menú «…» en la parte superior de esa vista y selecciona **Instalar desde VSIX…**.
+3. Abre el menú «…» de la barra superior y selecciona **Instalar desde VSIX…**, la última opción de la lista.
 4. Elige el archivo descargado. Si la extensión ya estaba instalada, acepta el reemplazo y recarga la ventana cuando se te pida.
 
 <video autoplay loop muted playsinline aria-label="Instalación de la extensión Latino.NET desde un archivo VSIX en la vista de Extensiones de VS Code">

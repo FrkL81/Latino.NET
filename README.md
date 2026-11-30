@@ -177,8 +177,8 @@ Para la mejor experiencia, instala el archivo `.vsix` incluido en el lanzamiento
 
 1. Abre Visual Studio Code.
 2. Ve a la vista de Extensiones (`Ctrl+Shift+X`).
-3. Haz clic en el ícono de tres puntos (**...**) en la parte superior derecha del panel.
-4. Selecciona **"Instalar desde VSIX..."**.
+3. Haz clic en el ícono de tres puntos (**...**) en la esquina superior derecha de la ventana.
+4. Selecciona **"Instalar desde VSIX..."**, la última opción del menú.
 5. Busca y selecciona el archivo `.vsix` descargado.
 
 #### 🔹 Método B: Terminal
