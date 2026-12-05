@@ -35,7 +35,7 @@ exclude_docs = """
 Referencia_CLI/**
 Guía_de_Estilo_del_Manual.md
 """
-extra_css = ["stylesheets/shiki-latino.css", "stylesheets/portada.css"]
+extra_css = ["stylesheets/shiki-latino.css", "stylesheets/portada.css", "stylesheets/nav-iconos.css"]
 extra_javascript = ["javascripts/shiki-highlighter.js"]
 
 '''
@@ -43,6 +43,7 @@ extra_javascript = ["javascripts/shiki-highlighter.js"]
 TEMA = """
 [project.theme]
 language = "es"
+custom_dir = "overrides"
 favicon = "assets/images/favicon.ico"
 features = [
   "navigation.sections", "navigation.top", "navigation.tracking",
