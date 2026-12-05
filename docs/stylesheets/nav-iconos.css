@@ -1,0 +1,16 @@
+/* Icono al inicio de los titulos de seccion del panel de navegacion.
+   El SVG (Lucide, del paquete zensical-ui) lo inserta en tiempo de build
+   overrides/partials/nav-item.html; aqui solo se le da tamano y aire.
+   El tema ya dimensiona .md-nav__link svg y .md-nav__title no, pero el
+   margen tras el icono no lo pone el tema en ninguno de los dos casos. */
+
+.md-nav__link .md-ellipsis > svg,
+.md-nav__title svg {
+  width: 1.3em;
+  height: 1.3em;
+  flex-shrink: 0;
+  vertical-align: -0.25em;
+  margin-right: 0.35em;
+  fill: none;
+  stroke: currentColor;
+}

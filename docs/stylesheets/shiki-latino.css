@@ -23,3 +23,24 @@ body[data-md-color-scheme] .language-latino .highlight,
 body[data-md-color-scheme] .shiki span {
   background-color: transparent !important;
 }
+
+/* Delimitadores () [] {} coloreados por profundidad en el cliente
+   (shiki-highlighter.js). Un ciclo de seis colores; el huerfano va en
+   rojo. En oscuro cada selector lleva !important y un nivel mas de
+   especificidad que la regla slate de arriba para no quedarse con el
+   color de token de Shiki. */
+.shiki span.brk-0 { color: #c0343c; }
+.shiki span.brk-1 { color: #bc4c00; }
+.shiki span.brk-2 { color: #bf8700; }
+.shiki span.brk-3 { color: #1a7f37; }
+.shiki span.brk-4 { color: #0969da; }
+.shiki span.brk-5 { color: #8250df; }
+.shiki span.brk-huerfano { color: #cf222e; }
+
+body[data-md-color-scheme="slate"] .shiki span.brk-0 { color: #ff7b72 !important; }
+body[data-md-color-scheme="slate"] .shiki span.brk-1 { color: #ffa657 !important; }
+body[data-md-color-scheme="slate"] .shiki span.brk-2 { color: #d29922 !important; }
+body[data-md-color-scheme="slate"] .shiki span.brk-3 { color: #56d364 !important; }
+body[data-md-color-scheme="slate"] .shiki span.brk-4 { color: #79c0ff !important; }
+body[data-md-color-scheme="slate"] .shiki span.brk-5 { color: #d2a8ff !important; }
+body[data-md-color-scheme="slate"] .shiki span.brk-huerfano { color: #f85149 !important; }

@@ -6,6 +6,8 @@
 
 > *Requiere una cuenta gratuita de GitHub. Utiliza la cuota mensual de 60 horas gratuitas de Codespaces.*
 
+📖 **[Manual en línea](https://frkl81.github.io/Latino.NET/)** — consulta la documentación completa sin instalar nada.
+
 ![Logo](assets/social_preview.png)
 
 **Latino.NET** es una reimplementación moderna y robusta del lenguaje **Latino**, construida desde cero sobre la solidez del ecosistema **.NET 10**.
