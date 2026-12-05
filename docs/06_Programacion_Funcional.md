@@ -58,7 +58,7 @@ Observa la ganancia inmediata de estabilidad:
 
 - **Cero variables mutables:** No existe un acumulador `total` cambiando de valor en cada iteración.
 - **Cero contadores manuales:** No hay índices `i` que puedan salirse de rango o causar desbordamientos (*off-by-one errors*).
-- **Inmutabilidad total:** La lista original `ventas` permanece intacta en la memoria; el cálculo no produce efectos secundarios accidentales.
+- **Inmutabilidad en este ejemplo:** La lista original `ventas` permanece intacta porque `lista.filtrar()` y `lista.transformar()` retornan listas nuevas. Ojo: no todo el pipeline es inmutable — `lista.ordenar()` e `lista.invertir()` mutan la lista que reciben, porque el operador `|>` no copia los datos al pasarlos (véase la librería `lista` en el capítulo 9).
 
 *(Nota: Si las funciones `filtrar`, `transformar`, `reducir` o el operador pipeline `|>` te resultan nuevos, no te preocupes: en las siguientes secciones desglosaremos cada una de estas herramientas paso a paso).*
 
@@ -1011,6 +1011,16 @@ escribir(nominasOriginales)   # [1000, 2000, 3000] ← intacta
 ```
 
 La regla práctica: **cuando necesites "modificar" una colección dentro de una función, crea una nueva en lugar de alterar la original**. Las funciones nativas de Latino.NET (`lista.transformar`, `lista.filtrar`, `lista.reducir`) siguen este principio por diseño — ninguna de ellas toca la colección que reciben.
+
+Esto tiene un matiz importante: no todas las funciones de lista son generadoras. `lista.ordenar()`, `lista.invertir()`, `lista.agregar()` y `lista.eliminar()` son **mutadoras**: modifican la lista original y retornan la misma referencia, incluso dentro de un pipeline `|>`, porque el operador no copia los datos al pasarlos. En cambio, `lista.filtrar()`, `lista.transformar()`, `lista.unicos()` y `lista.concatenar()` retornan una lista nueva y dejan la original intacta. Si el pipeline incluye una función mutadora y necesitas conservar la entrada, clónala antes con `clonar(datos)` —la copia es profunda: `clonar()` clona recursivamente las listas y diccionarios anidados, así que modificarlos en la copia tampoco toca la original—:
+
+```latino
+datos = [5, 2, 9, 1, 7]
+ordenados = clonar(datos) |> lista.ordenar()
+escribir("original:  " .. datos)
+escribir("ordenados: " .. ordenados)
+escribir("suma = " .. (ordenados |> lista.sumar()))
+```
 
 #### 4. Retornos seguros con `??` y `??=`
 

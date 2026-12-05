@@ -37,7 +37,7 @@ El bucle `para` está optimizado a bajo nivel mediante enumeradores directos en 
 
 **"Compón transformaciones con el Pipeline y funciones de orden superior".**
 
-Evita el "infierno de los paréntesis" y el desgaste de crear listas vacías para llenarlas manualmente con un `si` dentro de un bucle. El operador Pipeline (`|>`) pasa el resultado de la izquierda como **primer argumento** a la función de la derecha, permitiendo que tus datos fluyan de izquierda a derecha sin mutar las colecciones originales.
+Evita el "infierno de los paréntesis" y el desgaste de crear listas vacías para llenarlas manualmente con un `si` dentro de un bucle. El operador Pipeline (`|>`) pasa el resultado de la izquierda como **primer argumento** a la función de la derecha, permitiendo que tus datos fluyan de izquierda a derecha. Ojo: el pipeline no copia los datos al pasarlos; si la función llamada muta su entrada —como `lista.ordenar()`—, la colección original queda modificada. Para conservarla, clónela antes con `clonar(datos)`.
 
 ```latino
 # ❌ Difícil de leer (anidado de adentro hacia afuera) y con bucles manuales
